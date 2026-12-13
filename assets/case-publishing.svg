@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="176" viewBox="0 0 540 176" role="img" aria-labelledby="title desc">
+  <title id="title">Content engagement by publishing window</title>
+  <desc id="desc">Holdout heatmap of engagement rate by weekday and time slot.</desc>
+  <rect x="1" y="1" width="538" height="174" rx="13" fill="#eef3f9" stroke="#c6d8dd" stroke-width="2"/>
+  <text x="144" y="29" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650" text-anchor="middle">09:00</text>
+  <text x="280" y="29" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650" text-anchor="middle">12:00</text>
+  <text x="416" y="29" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650" text-anchor="middle">16:00</text>
+  <text x="27" y="53" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="570" text-anchor="start">Mon</text>
+  <rect x="83" y="37" width="125" height="20" rx="5" fill="#9bc4c6" />
+  <text x="145" y="51" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.2%</text>
+  <rect x="219" y="37" width="125" height="20" rx="5" fill="#87b7b9" />
+  <text x="281" y="51" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.5%</text>
+  <rect x="355" y="37" width="125" height="20" rx="5" fill="#b9d7d9" />
+  <text x="417" y="51" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">3.7%</text>
+  <text x="27" y="77" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="570" text-anchor="start">Tue</text>
+  <rect x="83" y="61" width="125" height="20" rx="5" fill="#b1d2d4" />
+  <text x="145" y="75" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">3.8%</text>
+  <rect x="219" y="61" width="125" height="20" rx="5" fill="#146e6f" />
+  <text x="281" y="75" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">6.4%</text>
+  <rect x="355" y="61" width="125" height="20" rx="5" fill="#accfd0" />
+  <text x="417" y="75" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">3.9%</text>
+  <text x="27" y="101" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="570" text-anchor="start">Wed</text>
+  <rect x="83" y="85" width="125" height="20" rx="5" fill="#98c2c4" />
+  <text x="145" y="99" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.2%</text>
+  <rect x="219" y="85" width="125" height="20" rx="5" fill="#90bdbf" />
+  <text x="281" y="99" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.3%</text>
+  <rect x="355" y="85" width="125" height="20" rx="5" fill="#a9cdcf" />
+  <text x="417" y="99" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">3.9%</text>
+  <text x="27" y="125" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="570" text-anchor="start">Thu</text>
+  <rect x="83" y="109" width="125" height="20" rx="5" fill="#9fc7c8" />
+  <text x="145" y="123" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.1%</text>
+  <rect x="219" y="109" width="125" height="20" rx="5" fill="#378485" />
+  <text x="281" y="123" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">5.8%</text>
+  <rect x="355" y="109" width="125" height="20" rx="5" fill="#90bdbf" />
+  <text x="417" y="123" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.3%</text>
+  <text x="27" y="149" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="570" text-anchor="start">Fri</text>
+  <rect x="83" y="133" width="125" height="20" rx="5" fill="#aacdcf" />
+  <text x="145" y="147" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">3.9%</text>
+  <rect x="219" y="133" width="125" height="20" rx="5" fill="#96c1c2" />
+  <text x="281" y="147" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.2%</text>
+  <rect x="355" y="133" width="125" height="20" rx="5" fill="#7bb0b1" />
+  <text x="417" y="147" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="670" text-anchor="middle">4.7%</text>
+</svg>
