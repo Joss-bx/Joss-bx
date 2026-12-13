@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 354" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 28 1280 292" role="img" aria-labelledby="title desc">
   <title id="title">Joss Xiu</title>
   <desc id="desc">Applied Data Science and Business Analytics</desc>
   <defs>
@@ -13,7 +13,7 @@
     </pattern>
     <path id="trend" d="M730 269 795 235 845 248 900 193 949 208 1001 162 1048 172 1110 111 1154 132 1223 88"/>
   </defs>
-  <rect width="1280" height="354" rx="13" fill="url(#navy)"/>
+  <rect y="28" width="1280" height="292" rx="13" fill="url(#navy)"/>
   <rect x="748" y="55" width="471" height="244" fill="url(#grid)"/>
   <g fill="none" stroke="#7ddacb" stroke-linecap="round" stroke-linejoin="round">
     <use href="#trend" transform="translate(0 30)" opacity=".14"/>
