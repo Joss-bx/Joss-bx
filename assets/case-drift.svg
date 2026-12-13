@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="176" viewBox="0 0 540 176" role="img" aria-labelledby="title desc">
+  <title id="title">Digital twin deviation over time</title>
+  <desc id="desc">Trailing deviation score around an injected shift, with an alert threshold.</desc>
+  <rect x="1" y="1" width="538" height="174" rx="13" fill="#edf4f7" stroke="#c6d8dd" stroke-width="2"/>
+  <rect x="254.92" y="36" width="59.16" height="96" rx="4" fill="#efd8d0" />
+  <text x="26" y="27" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="650" text-anchor="start">Trailing deviation score</text>
+  <text x="513" y="27" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="550" text-anchor="end">Synthetic signal</text>
+  <path d="M34 104.0L507 104.0" stroke="#a94732" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <polyline points="56.35,113.29 64.8,118.15 73.25,116.47 81.7,117.24 90.15,118.66 98.6,119.99 107.05,116.66 115.5,115.21 123.95,114.91 132.4,114.26 140.85,115.47 149.3,118.85 157.75,122.37 166.2,123.64 174.65,118.01 183.1,114.73 191.55,107.99 200.0,111.22 208.45,114.01 216.9,118.81 225.35,112.5 233.8,114.14 242.25,115.26 250.7,120.66 259.15,92.02 267.6,69.26 276.05,51.39 284.5,54.5 292.95,42.97 301.4,35.49 309.85,39.44 318.3,72.87 326.75,96.13 335.2,113.27 343.65,110.74 352.1,114.32 360.55,114.73 369.0,117.77 377.45,114.8 385.9,113.33 394.35,109.71 402.8,107.15 411.25,107.97 419.7,105.71 428.15,105.39 436.6,108.41 445.05,115.75 453.5,114.63 461.95,112.2 470.4,108.68 478.85,107.87 487.3,107.13 495.75,110.29 504.2,116.71" fill="none" stroke="#087972" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="31" y="145" width="14" height="10" rx="2" fill="#efd8d0" />
+  <text x="53" y="155" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="560" text-anchor="start">Injected shift</text>
+  <path d="M190 150L207 150" stroke="#a94732" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <text x="215" y="155" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="560" text-anchor="start">Alert threshold</text>
+</svg>
