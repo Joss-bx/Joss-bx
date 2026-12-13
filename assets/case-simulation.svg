@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="176" viewBox="0 0 540 176" role="img" aria-labelledby="title desc">
+  <title id="title">Completed decision paths</title>
+  <desc id="desc">Six completions at baseline and fifteen under guided rules in forty simulated scenarios.</desc>
+  <rect x="1" y="1" width="538" height="174" rx="13" fill="#f5f2ed" stroke="#c6d8dd" stroke-width="2"/>
+  <text x="27" y="83" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="650" text-anchor="start">Baseline</text>
+  <rect x="126" y="66" width="132" height="24" rx="5" fill="#81959b" />
+  <text x="269" y="85" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="680" text-anchor="start">6</text>
+  <text x="27" y="134" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="650" text-anchor="start">Guided</text>
+  <rect x="126" y="117" width="330" height="24" rx="5" fill="#087972" />
+  <text x="467" y="136" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="680" text-anchor="start">15</text>
+  <text x="27" y="35" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="630" text-anchor="start">Completed paths in 40 paired scenarios</text>
+</svg>
