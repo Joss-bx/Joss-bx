@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+  <title id="title">Credit card application funnel</title>
+  <desc id="desc">Synthetic stage counts with conversion from the prior stage and verification highlighted.</desc>
+  <rect x="1" y="1" width="1198" height="234" rx="16" fill="#ebf5f4" stroke="#bedbd5" stroke-width="2"/>
+  <text x="40" y="44" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="650" text-anchor="start">Applications in a 14-day window from submission</text>
+  <text x="1160" y="44" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="550" text-anchor="end">Synthetic cohort</text>
+  <rect x="40" y="68" width="264" height="130" rx="12" fill="#f7fbfb" />
+  <text x="57" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Submitted</text>
+  <text x="57" y="145" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="680" text-anchor="start">2,573</text>
+  <rect x="57" y="161" width="230" height="7" rx="3" fill="#cddfdf" />
+  <rect x="57" y="161" width="230.0" height="7" rx="3" fill="#087972" />
+  <text x="57" y="187" fill="#087972" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="630" text-anchor="start">Mature submissions</text>
+  <rect x="325" y="68" width="264" height="130" rx="12" fill="#f7fbfb" />
+  <text x="342" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Verification started</text>
+  <text x="342" y="145" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="680" text-anchor="start">2,305</text>
+  <rect x="342" y="161" width="230" height="7" rx="3" fill="#cddfdf" />
+  <rect x="342" y="161" width="206.04" height="7" rx="3" fill="#087972" />
+  <text x="342" y="187" fill="#087972" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="630" text-anchor="start">89.6% of previous stage</text>
+  <rect x="610" y="68" width="264" height="130" rx="12" fill="#f4e6de" />
+  <text x="627" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Verified</text>
+  <text x="627" y="145" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="680" text-anchor="start">1,669</text>
+  <rect x="627" y="161" width="230" height="7" rx="3" fill="#ddc2b4" />
+  <rect x="627" y="161" width="149.19" height="7" rx="3" fill="#a94732" />
+  <text x="627" y="187" fill="#a94732" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="630" text-anchor="start">72.4% of previous stage</text>
+  <rect x="895" y="68" width="264" height="130" rx="12" fill="#f7fbfb" />
+  <text x="912" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Approved</text>
+  <text x="912" y="145" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="680" text-anchor="start">1,190</text>
+  <rect x="912" y="161" width="230" height="7" rx="3" fill="#cddfdf" />
+  <rect x="912" y="161" width="106.37" height="7" rx="3" fill="#087972" />
+  <text x="912" y="187" fill="#087972" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="630" text-anchor="start">71.3% of previous stage</text>
+</svg>
