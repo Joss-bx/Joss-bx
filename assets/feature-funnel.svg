@@ -8,7 +8,7 @@
   <text x="57" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Submitted</text>
   <text x="57" y="145" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="680" text-anchor="start">2,573</text>
   <rect x="57" y="161" width="230" height="7" rx="3" fill="#cddfdf" />
-  <rect x="57" y="161" width="230.0" height="7" rx="3" fill="#087972" />
+  <rect x="57" y="161" width="230.00" height="7" rx="3" fill="#087972" />
   <text x="57" y="187" fill="#087972" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="630" text-anchor="start">Mature submissions</text>
   <rect x="325" y="68" width="264" height="130" rx="12" fill="#f7fbfb" />
   <text x="342" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Verification started</text>
@@ -20,12 +20,12 @@
   <text x="627" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Verified</text>
   <text x="627" y="145" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="680" text-anchor="start">1,669</text>
   <rect x="627" y="161" width="230" height="7" rx="3" fill="#ddc2b4" />
-  <rect x="627" y="161" width="149.19" height="7" rx="3" fill="#a94732" />
+  <rect x="627" y="161" width="166.54" height="7" rx="3" fill="#a94732" />
   <text x="627" y="187" fill="#a94732" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="630" text-anchor="start">72.4% of previous stage</text>
   <rect x="895" y="68" width="264" height="130" rx="12" fill="#f7fbfb" />
   <text x="912" y="98" fill="#375469" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="570" text-anchor="start">Approved</text>
   <text x="912" y="145" fill="#142941" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="680" text-anchor="start">1,190</text>
   <rect x="912" y="161" width="230" height="7" rx="3" fill="#cddfdf" />
-  <rect x="912" y="161" width="106.37" height="7" rx="3" fill="#087972" />
+  <rect x="912" y="161" width="163.99" height="7" rx="3" fill="#087972" />
   <text x="912" y="187" fill="#087972" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="630" text-anchor="start">71.3% of previous stage</text>
 </svg>
