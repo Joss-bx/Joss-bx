@@ -2,7 +2,7 @@
 
 I’m Joss, a Cornell student focused on sustainable business and economic policy, with an economics degree from Ohio State. I use data to find where a process gets stuck and help teams decide what to fix or test.
 
-[**Explore the portfolio**](https://github.com/Joss-bx/data-science-portfolio) &nbsp;·&nbsp; [**Connect on LinkedIn**](https://www.linkedin.com/in/joss-xiu-a06a19455/)
+[**Visit my personal website**](https://joss-bx.github.io/) &nbsp;·&nbsp; [**Explore the code portfolio**](https://github.com/Joss-bx/data-science-portfolio) &nbsp;·&nbsp; [**Connect on LinkedIn**](https://www.linkedin.com/in/joss-xiu-a06a19455/)
 
 ## Featured Project
 
